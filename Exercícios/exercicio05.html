@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Exercício 05</title>
+</head>
+
+<body>
+</div>
+<div class="tela">
+    <div class="lateral"></div>
+    <div class="cima">
+    <div class="conteudo">
+        <p>UM TEXTO AQUI</p>
+        <h1>UM TEXTO AQUI</h1>
+        <h1 class="vermelho">UM TEXTO AQUI</h1>
+        <h1 class="azul">UM TEXTO AQUI</h1>
+        <div class="botao">UM TEXTO AQUI
+    </div>
+    </div>
+</div>
+</div>
+</body>
+</html>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.tela {
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+}
+
+.lateral {
+    width: 500px;
+    height: 1080px;
+    background: red;
+}
+
+.cima {
+    width: 100%;
+    height: 150px;
+    background: black;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.conteudo {
+    padding-left: 40px;
+    padding-top: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+p {
+    font-size: 30px;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: normal;
+}
+
+.vermelho {
+    color: red;
+    font-size: 50px;
+    margin-left: 170px;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.azul {
+    color: blue;
+    font-size: 80px;
+    margin-left: 50px;
+}
+
+.botao {
+    width: 530px;
+    height: 65px;
+    font-size: 25px;
+    margin-left: 100px;
+    margin-top: 25px;
+    background: #71DF1A;
+    border: 6px solid black;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+</style>

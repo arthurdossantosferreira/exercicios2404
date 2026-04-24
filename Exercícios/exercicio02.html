@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Exercício 02</title>
+</head>
+
+<body>
+<div class="tela">
+    <div class="imagens">
+        <img src="assets/img/passaro.jpg">
+        <img src="assets/img/passaro.jpg">
+    </div>
+
+    <p class="texto-pequeno">Um texto legal aqui</p>
+    <h1>Um texto legal aqui</h1>
+    <h2>Um texto legal aqui</h2>
+    <p class="baixo">Um texto legal aqui</p>
+</div>
+</body>
+</html>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.tela {
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.imagens {
+    display: flex;
+    gap: 110px;
+}
+
+img {
+    width: 260px;
+    height: 190px;
+    object-fit: cover;
+}
+
+.texto-pequeno {
+    margin-top: 45px;
+    font-size: 14px;
+}
+
+h1 {
+    margin-top: 30px;
+    color: #c83232;
+    font-size: 44px;
+    font-weight: normal;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #3157c9;
+    font-size: 20px;
+    letter-spacing: 12px;
+    font-weight: normal;
+}
+
+.baixo {
+    margin-top: 35px;
+    font-size: 14px;
+}
+</style>

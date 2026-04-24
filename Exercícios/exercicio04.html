@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Exercício 04</title>
+</head>
+
+<body>
+<div class="tela">
+    <div class="caixa1">Um texto legal aqui</div>
+    <div class="caixa2">Outro texto aqui</div>
+    <div class="banner">Um texto legal aqui</div>
+</div>
+</body>
+</html>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.tela {
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 70px;
+}
+
+.caixa1 {
+    width: 390px;
+    height: 75px;
+    background: #ddd;
+    border: 3px solid black;
+    color: #c83232;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa2 {
+    width: 390px;
+    height: 75px;
+    margin-top: 45px;
+    background: purple;
+    border: 3px solid black;
+    color: white;
+    letter-spacing: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner {
+    width: 390px;
+    height: 90px;
+    margin-top: 45px;
+    border: 5px solid black;
+    font-weight: 700;
+    border-radius: 50px;
+    background-image: url("assets/img/passaro.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+</style>
